@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Download } from "lucide-react";
 import { navLinks, profile, ui } from "../data";
 import { Close, Menu, Moon, Sun } from "./Icons";
 
@@ -70,6 +71,16 @@ export default function Navbar({ theme, onToggleTheme }) {
         </nav>
 
         <div className="nav-actions">
+          <a
+            className="button button-ghost button-small nav-resume"
+            href="/Srimathi-S-Resume.pdf"
+            download
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Download Srimathi's resume as PDF"
+          >
+            Resume
+          </a>
           <button
             className="icon-button theme-toggle"
             type="button"
@@ -110,6 +121,17 @@ export default function Navbar({ theme, onToggleTheme }) {
                 <span aria-hidden="true">0{index + 1}</span>
               </a>
             ))}
+            <a
+              className="mobile-resume"
+              href="/Srimathi-S-Resume.pdf"
+              download
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download Srimathi's resume as PDF"
+            >
+              <span>Resume</span>
+              <Download size={17} aria-hidden="true" />
+            </a>
           </div>
         </nav>
       ) : null}

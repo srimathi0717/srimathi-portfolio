@@ -500,6 +500,11 @@ main:focus {
   display: none;
 }
 
+.mobile-resume {
+  justify-content: flex-start;
+  gap: 0.65rem;
+}
+
 .mobile-menu {
   position: absolute;
   top: 100%;
@@ -2427,6 +2432,10 @@ main:focus {
 
 @media (max-width: 900px) {
   .desktop-nav {
+    display: none;
+  }
+
+  .nav-resume {
     display: none;
   }
 

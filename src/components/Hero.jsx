@@ -1,3 +1,4 @@
+import { Download } from "lucide-react";
 import { profile, socialLinks, ui } from "../data";
 import { ArrowRight, ContactIcon, Mail } from "./Icons";
 
@@ -29,6 +30,17 @@ export default function Hero() {
             <a className="button button-ghost" href="#contact">
               {ui.secondaryCta}
               <Mail size={16} />
+            </a>
+            <a
+              className="button button-ghost"
+              href="/Srimathi-S-Resume.pdf"
+              download
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download Srimathi's resume as PDF"
+            >
+              Download Resume
+              <Download size={16} />
             </a>
           </div>
 
